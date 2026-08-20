@@ -1,0 +1,2302 @@
+*		{
+    Margin: 0;
+    Padding: 0;
+    Box-sizing: border-box;
+}
+
+Body {
+    Font-family: Arial, sans-serif;
+    Line-height: 1.6;
+    Color: #222;
+    Background: #ffffff;
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+    Display: flex;
+    Justify-content: space-between;
+    Align-items: center;
+    Padding: 20px 8%;
+    Background: #ffffff;
+}
+
+.logo {
+    Font-size: 24px;
+    Letter-spacing: 2px;
+}
+
+.nav-links {
+    Display: flex;
+    List-style: none;
+    Gap: 30px;
+}
+
+.nav-links a {
+    Text-decoration: none;
+    Color: #222;
+    Font-weight: bold;
+}
+
+.nav-links a:hover {
+    Color: #087f5b;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 60px 8%;
+    background: #111;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.profile-photo {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #dfff00;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.welcome {
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    color: #dfff00;
+}
+
+.hero h2 {
+    font-size: 55px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #dddddd;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #dfff00;
+    color: #111;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.secondary-btn {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+
+/* BUTTONS */
+
+.hero-buttons {
+    Display: flex;
+    Justify-content: center;
+    Gap: 15px;
+}
+
+.btn {
+    Display: inline-block;
+    Padding: 14px 28px;
+    Background: #087f5b;
+    Color: white;
+    Text-decoration: none;
+    Border-radius: 5px;
+    Font-weight: bold;
+}
+
+.btn:hover {
+    Opacity: 0.85;
+}
+
+.secondary-btn {
+    Background: white;
+    Color: #222;
+}
+
+
+/* GENERAL SECTIONS */
+
+.about-section,
+.services-section {
+    Padding: 90px 8%;
+}
+
+.section-title {
+    Text-align: center;
+    Margin-bottom: 50px;
+}
+
+.section-title p {
+    Font-size: 14px;
+    Letter-spacing: 3px;
+    Color: #087f5b;
+    Font-weight: bold;
+}
+
+.section-title h2 {
+    Font-size: 40px;
+}
+
+
+/* ABOUT */
+
+.about-content {
+    Max-width: 850px;
+    Margin: auto;
+    Text-align: center;
+}
+
+.about-text h3 {
+    Font-size: 28px;
+    Margin-bottom: 20px;
+}
+
+.about-text p {
+    Margin-bottom: 15px;
+    Font-size: 18px;
+}
+
+.read-more {
+    Display: inline-block;
+    Margin-top: 20px;
+    Color: #087f5b;
+    Text-decoration: none;
+    Font-weight: bold;
+}
+
+
+/* SERVICES */
+
+.services-section {
+    Background: #f5f5f5;
+}
+
+.services {
+    Display: grid;
+    Grid-template-columns: repeat(4, 1fr);
+    Gap: 25px;
+}
+
+.service-card {
+    Background: white;
+    Padding: 30px;
+    Border-radius: 10px;
+    Text-align: center;
+}
+
+.service-card h3 {
+    Margin-bottom: 15px;
+}
+
+
+/* PHILOSOPHY */
+
+.philosophy {
+    Padding: 100px 8%;
+    Text-align: center;
+    Background: #111;
+    Color: white;
+}
+
+.philosophy-content {
+    Max-width: 850px;
+    Margin: auto;
+}
+
+.philosophy h2 {
+    Font-size: 42px;
+    Margin: 20px 0;
+}
+
+
+/* CONTACT */
+
+.contact-section {
+    Padding: 90px 8%;
+    Text-align: center;
+}
+
+.contact-section h2 {
+    Font-size: 40px;
+    Margin-bottom: 15px;
+}
+
+.contact-section p {
+    Margin-bottom: 30px;
+}
+
+
+/* FOOTER */
+
+Footer {
+    Text-align: center;
+    Padding: 25px;
+    Background: #111;
+    Color: white;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .navbar {
+        Flex-direction: column;
+        Gap: 20px;
+    }
+
+    .nav-links {
+        Gap: 15px;
+        Flex-wrap: wrap;
+        Justify-content: center;
+    }
+.contact-container{
+grid-templete-column: 1fr;
+}
+
+    .hero h2 {
+        Font-size: 40px;
+    }
+
+    .hero-buttons {
+        Flex-direction: column;
+    }
+
+    .services {
+        Grid-template-columns: 1fr;
+    }
+.about-content{
+flex-direction: column;
+text-align: center;	
+}
+.about-image img{
+max-width: 350px;
+}
+.about-text h3{
+font-size: 25px;
+}
+.services-container{
+grid-templete-columns: 1fr;
+}
+}
+.profile-photo{
+width: 220px;
+height: 220px;
+object-fit: cover;
+border-radius: 50%;
+margin-bottom: 25px;
+border: 4px solid white;
+}
+.about-section {
+    Padding: 90px 8%;
+    Background: white;
+    Color: #111;
+}
+
+.section-title {
+    Text-align: center;
+    Margin-bottom: 50px;
+}
+
+.section-title h2 {
+    Font-size: 40px;
+    Margin-top: 5px;
+}
+
+.about-content {
+    Display: grid;
+    Align-items: center;
+    Gap: 60px;
+    Max-width: 1050px;
+    Margin: 50px auto 0;
+    grid-template-columns:1fr 1fr;
+}
+
+.about-image {
+    Flex: 1;
+}
+
+.about-image img {
+    Width: 100%;
+    Max-width: 500px;
+    Border-radius: 15px;
+    Display: block;
+    margin:0 auto;
+    object-fit: cover;
+}
+
+.about-text {
+    text-align: left;
+}
+
+.about-text h3 {
+    Font-size: 30px;
+    Margin-bottom: 20px;
+}
+
+.about-text p {
+    Font-size: 17px;
+    Line-height: 1.7;
+    Margin-bottom: 18px;
+}
+.services {
+    padding: 90px 8%;
+    background: #f5f5f5;
+    color: #111;
+}
+
+.services-container {
+    max-width: 1100px;
+    margin: 50px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    line-height: 1.6;
+    color: #555;
+}.services {
+    padding: 90px 8%;
+    background: #f5f5f5;
+    color: #111;
+}
+
+.services-container {
+    max-width: 1100px;
+    margin: 50px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    line-height: 1.6;
+    color: #555;
+}
+.contact-section {
+    padding: 90px 8%;
+    background: #111;
+    color: white;
+}
+
+.contact-container {
+    max-width: 1000px;
+    margin: 50px auto 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.contact-info h3 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+    color: #dddddd;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+html{
+scroll-behaviour: smooth;
+}
+
+
+.journey-content {
+    max-width: 1050px;
+    margin: 50px auto 0;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.journey-text h3,
+.journey-highlight h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.journey-text p,
+.journey-highlight p {
+    line-height: 1.8;
+    color: #dddddd;
+    margin-bottom: 20px;
+}
+
+.journey-highlight {
+    padding: 35px;
+    border-left: 4px solid #dfff00;
+    background: #1b1b1b;
+}
+
+@media (max-width: 800px) {
+    .journey-content {
+        grid-template-columns: 1fr;
+    }
+}
+/* ===== COACHING GALLERY ===== */
+
+.gallery-section {
+    Padding: 90px 8%;
+    Background: #f5f5f5;
+    Text-align: center;
+}
+
+.gallery {
+    Max-width: 1100px;
+    Margin: 50px auto 0;
+    Display: grid;
+    Grid-template-columns: repeat(3, 1fr);
+    Gap: 25px;
+}
+
+.gallery-card {
+    Background: white;
+    Border-radius: 15px;
+    Overflow: hidden;
+    Box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+    Transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-card:hover {
+    Transform: translateY(-8px);
+    Box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-card img {
+    Width: 100%;
+    Height: 350px;
+    Object-fit: cover;
+    Display: block;
+}
+
+.gallery-caption {
+    Padding: 25px 20px;
+}
+
+.gallery-caption h3 {
+    Font-size: 22px;
+    Margin-bottom: 10px;
+}
+
+.gallery-caption p {
+    Color: #555;
+    Line-height: 1.6;
+}
+
+/* Gallery on phones */
+
+@media (max-width: 800px) {
+
+    .gallery {
+        Grid-template-columns: 1fr;
+    }
+
+    .gallery-card img {
+        Height: auto;
+        Max-height: 450px;
+    }
+
+}
+.contact-form label {
+    Font-weight: bold;
+    Margin-top: 5px;
+    Text-align: left;
+    Color: white;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    Outline: 2px solid #dfff00;
+}
+/* ===== COACHING APPROACH ===== */
+
+.approach-section {
+    Padding: 90px 8%;
+    Background: #ffffff;
+    Color: #111;
+}
+
+.approach-container {
+    Max-width: 1100px;
+    Margin: 50px auto 0;
+    Display: grid;
+    Grid-template-columns: repeat(2, 1fr);
+    Gap: 25px;
+}
+
+.approach-card {
+    Padding: 35px;
+    Background: #f5f5f5;
+    Border-radius: 12px;
+    Border-left: 4px solid #087f5b;
+    Transition: transform 0.3s ease;
+}
+
+.approach-card:hover {
+    Transform: translateY(-6px);
+}
+
+.approach-card span {
+    Font-size: 14px;
+    Font-weight: bold;
+    Color: #087f5b;
+}
+
+.approach-card h3 {
+    Font-size: 24px;
+    Margin: 12px 0;
+}
+
+.approach-card p {
+    Line-height: 1.7;
+    Color: #555;
+}
+
+@media (max-width: 800px) {
+
+    .approach-container {
+        Grid-template-columns: 1fr;
+    }
+
+}
+/* ================================
+   WEBSITE BACKGROUND STYLE
+   ================================ */
+
+Body {
+    Background:
+        Linear-gradient(rgba(255, 255, 255, 0.96), rgba(245, 247, 250, 0.96)),
+        url("images/football-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+/* ================================
+   FOOTBALL JOURNEY BACKGROUND
+   ================================ */
+
+.journey-section {
+    Padding: 90px 8%;
+    Background:
+        Linear-gradient(rgba(17, 17, 17, 0.82), rgba(17, 17, 17, 0.82)),
+        url("images/football-bg-1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
+
+.journey-content {
+    Max-width: 1050px;
+    Margin: 50px auto 0;
+    Display: grid;
+    Grid-template-columns: 2fr 1fr;
+    Gap: 50px;
+    Align-items: center;
+}
+
+.journey-text h3,
+.journey-highlight h3 {
+    Font-size: 28px;
+    Margin-bottom: 20px;
+}
+
+.journey-text p,
+.journey-highlight p {
+    Line-height: 1.8;
+    Color: #dddddd;
+    Margin-bottom: 20px;
+}
+
+.journey-highlight {
+    Padding: 35px;
+    Border-left: 4px solid #dfff00;
+    Background: rgba(27, 27, 27, 0.9);
+    Border-radius: 8px;
+}
+
+@media (max-width: 800px) {
+    .journey-content {
+        Grid-template-columns: 1fr;
+    }
+
+    .journey-section {
+        Background-attachment: scroll;
+    }
+}
+/* ===== COACHING APPROACH ===== */
+
+.approach-section {
+    Padding: 90px 8%;
+    Background: #f5f5f5;
+}
+
+.approach-container {
+    Max-width: 1100px;
+    Margin: 50px auto 0;
+    Display: grid;
+    Grid-template-columns: repeat(2, 1fr);
+    Gap: 25px;
+}
+
+.approach-card {
+    Position: relative;
+    Padding: 35px;
+    Background: white;
+    Border-radius: 14px;
+    Border-top: 4px solid #087f5b;
+    Box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    Transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.approach-card:hover {
+    Transform: translateY(-7px);
+    Box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.approach-card span {
+    Display: inline-block;
+    Font-size: 14px;
+    Font-weight: bold;
+    Color: #087f5b;
+    Margin-bottom: 10px;
+}
+
+.approach-card h3 {
+    Font-size: 24px;
+    Margin-bottom: 12px;
+}
+
+.approach-card p {
+    Line-height: 1.7;
+    Color: #555;
+}
+
+@media (max-width: 800px) {
+    .approach-container {
+        Grid-template-columns: 1fr;
+    }
+}
+/* ===== JAVASCRIPT SECTION ANIMATION ===== */
+
+.section-hidden {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.section-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ===== ACTIVE NAVIGATION ===== */
+
+.nav-links a.active {
+    color: #087f5b;
+}
+/* ===== MOBILE NAVIGATION ===== */
+
+.menu-toggle {
+    Display: none;
+    Background: none;
+    Border: none;
+    Color: #222;
+    Font-size: 30px;
+    Cursor: pointer;
+}
+
+@media (max-width: 800px) {
+
+    .navbar {
+        Position: relative;
+        Flex-direction: row;
+        Justify-content: space-between;
+        Align-items: center;
+    }
+
+    .menu-toggle {
+        Display: block;
+    }
+
+    .nav-links {
+        Display: none;
+        Position: absolute;
+        Top: 100%;
+        Left: 0;
+        Width: 100%;
+        Padding: 20px;
+        Background: white;
+        Flex-direction: column;
+        Gap: 20px;
+        Text-align: center;
+        Box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+    }
+
+    .nav-links.mobile-open {
+        Display: flex;
+    }
+}
+/* ========================================
+   COACHING PAGE
+======================================== */
+
+.coaching-hero {
+    min-height: 65vh;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url("images/football-bg-1.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.coaching-hero-content {
+    max-width: 800px;
+}
+
+.coaching-hero h2 {
+    font-size: 55px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.coaching-hero p:not(.welcome) {
+    font-size: 20px;
+    color: #dddddd;
+    margin-bottom: 30px;
+}
+
+
+/* COACHING INTRO */
+
+.coaching-intro {
+    padding: 90px 8%;
+    background: white;
+}
+
+.coaching-intro .section-title {
+    max-width: 850px;
+    margin: auto;
+}
+
+.coaching-intro .section-title p:last-child {
+    font-size: 18px;
+    color: #555;
+    margin-top: 20px;
+}
+
+
+/* COACHING SERVICES */
+
+.coaching-services {
+    padding: 90px 8%;
+    background: #f5f5f5;
+}
+
+.coaching-services-container {
+    max-width: 1100px;
+    margin: 50px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.coaching-service-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.coaching-service-card:hover {
+    transform: translateY(-8px);
+}
+
+.coaching-service-card .service-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.coaching-service-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.coaching-service-card p {
+    line-height: 1.6;
+    color: #555;
+}
+
+
+/* COACHING PHILOSOPHY */
+
+.coaching-philosophy {
+    padding: 100px 8%;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+.coaching-philosophy-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.coaching-philosophy h2 {
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.coaching-philosophy p:last-child {
+    color: #dddddd;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* COACHING CTA */
+
+.coaching-cta {
+    padding: 90px 8%;
+    text-align: center;
+    background: white;
+}
+
+.coaching-cta h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.coaching-cta p:not(.welcome) {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #555;
+    font-size: 18px;
+}
+
+
+/* MOBILE COACHING PAGE */
+
+@media (max-width: 800px) {
+
+    .coaching-hero {
+        min-height: 55vh;
+    }
+
+    .coaching-hero h2 {
+        font-size: 40px;
+    }
+
+    .coaching-services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .coaching-philosophy h2 {
+        font-size: 32px;
+    }
+
+    .coaching-cta h2 {
+        font-size: 32px;
+    }
+
+}
+/* ========================================
+   ABOUT PAGE
+======================================== */
+
+.about-page-hero {
+    Min-height: 55vh;
+    Padding: 80px 8%;
+    Display: flex;
+    Align-items: center;
+    Justify-content: center;
+    Text-align: center;
+    Background:
+        Linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)),
+        url(“images/football-bg-1.jpg”) center/cover no-repeat;
+    color: white;
+}
+
+.about-page-hero-content {
+    Max-width: 800px;
+}
+
+.about-page-hero h2 {
+    Font-size: 55px;
+    Line-height: 1.1;
+    Margin-bottom: 25px;
+}
+
+.about-page-hero-content p:not(.welcome) {
+    Font-size: 20px;
+    Color: #dddddd;
+}
+
+
+/* ABOUT CONTENT */
+
+.about-page-section {
+    Padding: 90px 8%;
+    Background: white;
+}
+
+.about-page-container {
+    Max-width: 1100px;
+    Margin: auto;
+    Display: grid;
+    Grid-template-columns: 1fr 1fr;
+    Gap: 60px;
+    Align-items: center;
+}
+
+.about-page-image img {
+    Width: 100%;
+    Max-width: 520px;
+    Display: block;
+    Margin: auto;
+    Border-radius: 15px;
+    Object-fit: cover;
+}
+
+.about-page-text h2 {
+    Font-size: 40px;
+    Line-height: 1.2;
+    Margin: 10px 0 25px;
+}
+
+.about-page-text p {
+    Font-size: 17px;
+    Line-height: 1.8;
+    Margin-bottom: 18px;
+    Color: #444;
+}
+
+
+/* VALUES */
+
+.values-section {
+    Padding: 90px 8%;
+    Background: #f5f5f5;
+}
+
+.values-container {
+    Max-width: 1100px;
+    Margin: 50px auto 0;
+    Display: grid;
+    Grid-template-columns: repeat(4, 1fr);
+    Gap: 25px;
+}
+
+.value-card {
+    Background: white;
+    Padding: 35px 25px;
+    Border-radius: 12px;
+    Text-align: center;
+    Box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    Transition: transform 0.3s ease;
+}
+
+.value-card:hover {
+    Transform: translateY(-8px);
+}
+
+.value-card h3 {
+    Font-size: 22px;
+    Margin-bottom: 12px;
+}
+
+.value-card p {
+    Line-height: 1.6;
+    Color: #555;
+}
+
+
+/* ABOUT PHILOSOPHY */
+
+.about-philosophy {
+    Padding: 100px 8%;
+    Background: #111;
+    Color: white;
+    Text-align: center;
+}
+
+.about-philosophy-content {
+    Max-width: 850px;
+    Margin: auto;
+}
+
+.about-philosophy h2 {
+    Font-size: 42px;
+    Margin: 20px 0;
+}
+
+.about-philosophy p:last-child {
+    Color: #dddddd;
+    Font-size: 18px;
+}
+
+
+/* ABOUT CTA */
+
+.about-cta {
+    Padding: 90px 8%;
+    Text-align: center;
+    Background: white;
+}
+
+.about-cta h2 {
+    Font-size: 40px;
+    Margin: 15px 0;
+}
+
+.about-cta p:not(.welcome) {
+    Max-width: 650px;
+    Margin: 0 auto 30px;
+    Color: #555;
+    Font-size: 18px;
+}
+
+
+/* ABOUT MOBILE */
+
+@media (max-width: 900px) {
+
+    .about-page-container {
+        Grid-template-columns: 1fr;
+    }
+
+    .values-container {
+        Grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-page-hero h2 {
+        Font-size: 42px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .values-container {
+        Grid-template-columns: 1fr;
+    }
+
+    .about-page-hero h2 {
+        Font-size: 36px;
+    }
+
+    .about-page-text h2 {
+        Font-size: 32px;
+    }
+
+    .about-philosophy h2 {
+        Font-size: 32px;
+    }
+
+}
+/* ========================================
+   JOURNEY PAGE
+======================================== */
+
+.journey-page-hero {
+    min-height: 55vh;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)),
+        url("images/football-bg-1.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.journey-page-hero-content {
+    max-width: 800px;
+}
+
+.journey-page-hero h2 {
+    font-size: 55px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.journey-page-hero-content p:not(.welcome) {
+    font-size: 20px;
+    color: #dddddd;
+}
+
+
+/* JOURNEY STORY */
+
+.journey-story {
+    padding: 90px 8%;
+    background: white;
+}
+
+.journey-story-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.journey-story-text h2 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin: 10px 0 25px;
+}
+
+.journey-story-text p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 18px;
+}
+
+.journey-highlight {
+    padding: 35px;
+    background: #111;
+    color: white;
+    border-left: 5px solid #dfff00;
+    border-radius: 8px;
+}
+
+.journey-highlight h3 {
+    font-size: 27px;
+    margin: 15px 0;
+}
+
+.journey-highlight p:last-child {
+    color: #dddddd;
+    line-height: 1.7;
+}
+
+
+/* TIMELINE */
+
+.journey-timeline {
+    padding: 90px 8%;
+    background: #f5f5f5;
+}
+
+.timeline-container {
+    max-width: 900px;
+    margin: 50px auto 0;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 25px;
+    margin-bottom: 30px;
+    align-items: start;
+}
+
+.timeline-number {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #111;
+    color: #dfff00;
+    font-weight: bold;
+    border-radius: 50%;
+}
+
+.timeline-content {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+}
+
+.timeline-content h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.timeline-content p {
+    line-height: 1.7;
+    color: #555;
+}
+
+
+/* JOURNEY GALLERY */
+
+.journey-gallery {
+    padding: 90px 8%;
+    background: white;
+}
+
+
+/* VISION */
+
+.journey-vision {
+    padding: 100px 8%;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+.journey-vision-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.journey-vision h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.journey-vision p:last-child {
+    color: #dddddd;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* JOURNEY CTA */
+
+.journey-cta {
+    padding: 90px 8%;
+    text-align: center;
+    background: white;
+}
+
+.journey-cta h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.journey-cta p:not(.welcome) {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #555;
+    font-size: 18px;
+}
+
+
+/* JOURNEY MOBILE */
+
+@media (max-width: 800px) {
+
+    .journey-page-hero h2 {
+        font-size: 40px;
+    }
+
+    .journey-story-container {
+        grid-template-columns: 1fr;
+    }
+
+    .journey-story-text h2 {
+        font-size: 32px;
+    }
+
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .journey-vision h2 {
+        font-size: 32px;
+    }
+
+    .journey-cta h2 {
+        font-size: 32px;
+    }
+
+}
+/* ========================================
+   CONTACT PAGE
+======================================== */
+
+.contact-page-hero {
+    min-height: 55vh;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)),
+        url("images/football-bg-1.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.contact-page-hero-content {
+    max-width: 800px;
+}
+
+.contact-page-hero h2 {
+    font-size: 55px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.contact-page-hero-content p:not(.welcome) {
+    font-size: 20px;
+    color: #dddddd;
+}
+
+
+/* CONTACT CONTENT */
+
+.contact-page-section {
+    padding: 90px 8%;
+    background: white;
+}
+
+.contact-page-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.contact-page-info h2,
+.contact-page-form h2 {
+    font-size: 36px;
+    margin: 10px 0 25px;
+}
+
+.contact-page-info > p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.contact-detail {
+    margin-bottom: 25px;
+}
+
+.contact-detail h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.contact-detail p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.contact-detail a {
+    color: #087f5b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-detail a:hover {
+    text-decoration: underline;
+}
+
+
+/* CONTACT FORM */
+
+.contact-page-form {
+    background: #f5f5f5;
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.contact-page-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-page-form label {
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.contact-page-form input,
+.contact-page-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.contact-page-form textarea {
+    resize: vertical;
+}
+
+.contact-page-form button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+
+/* CONTACT CTA */
+
+.contact-cta {
+    padding: 90px 8%;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+.contact-cta h2 {
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.contact-cta p:last-child {
+    color: #dddddd;
+    font-size: 18px;
+}
+
+
+/* CONTACT MOBILE */
+
+@media (max-width: 800px) {
+
+    .contact-page-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .contact-page-hero h2 {
+        font-size: 40px;
+    }
+
+    .contact-page-form {
+        padding: 25px;
+    }
+
+    .contact-cta h2 {
+        font-size: 32px;
+    }
+
+}
+/* ========================================
+   HOMEPAGE
+======================================== */
+
+.homepage-hero {
+    min-height: 85vh;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.72),
+            rgba(0, 0, 0, 0.72)
+        ),
+        url("images/football-bg-1.jpg") center/cover no-repeat;
+
+    color: white;
+}
+
+.homepage-hero .hero-content {
+    max-width: 650px;
+}
+
+.homepage-hero .hero-image {
+    flex-shrink: 0;
+}
+
+.homepage-hero .profile-photo {
+    width: 330px;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #dfff00;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.5);
+}
+
+
+/* HOME INTRO */
+
+.home-intro {
+    padding: 90px 8%;
+    background: white;
+}
+
+.home-intro-container {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.home-intro-container p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 18px;
+}
+
+
+/* HOME EXPLORE */
+
+.home-explore {
+    padding: 90px 8%;
+    background: #f5f5f5;
+}
+
+.home-cards {
+    max-width: 1100px;
+    margin: 50px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.home-card {
+    display: block;
+    padding: 35px 25px;
+
+    background: white;
+    color: #222;
+
+    text-decoration: none;
+    text-align: center;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.home-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.home-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.home-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+
+/* HOME PHILOSOPHY */
+
+.home-philosophy {
+    padding: 100px 8%;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+.home-philosophy-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.home-philosophy h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.home-philosophy p:last-child {
+    color: #dddddd;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* HOME CTA */
+
+.home-cta {
+    padding: 90px 8%;
+    text-align: center;
+    background: white;
+}
+
+.home-cta h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.home-cta p:not(.welcome) {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: #555;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* HOMEPAGE MOBILE */
+
+@media (max-width: 900px) {
+
+    .homepage-hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .homepage-hero .profile-photo {
+        width: 250px;
+        height: 250px;
+    }
+
+    .home-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .homepage-hero {
+        min-height: 80vh;
+        padding: 60px 6%;
+    }
+
+    .homepage-hero h2 {
+        font-size: 40px;
+    }
+
+    .homepage-hero .profile-photo {
+        width: 210px;
+        height: 210px;
+    }
+
+    .home-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .home-philosophy h2 {
+        font-size: 32px;
+    }
+
+    .home-cta h2 {
+        font-size: 32px;
+    }
+
+}
+/* ========================================
+   ACHIEVEMENTS & EXPERIENCE
+======================================== */
+
+.achievements-section {
+    padding: 90px 8%;
+    background: #f5f5f5;
+    color: #111;
+}
+
+.achievements-container {
+    max-width: 1100px;
+    margin: 50px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.achievement-card {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.3s ease;
+}
+
+.achievement-card:hover {
+    transform: translateY(-6px);
+}
+
+.achievement-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.achievement-card h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.achievement-card > p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.achievement-card ul {
+    padding-left: 20px;
+}
+
+.achievement-card li {
+    margin-bottom: 12px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.highlight-number {
+    display: inline-block;
+    margin: 10px 0 18px;
+    padding: 10px 18px;
+
+    background: #111;
+    color: #dfff00;
+
+    border-radius: 5px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+/* ACHIEVEMENTS MOBILE */
+
+@media (max-width: 800px) {
+
+    .achievements-container {
+        grid-template-columns: 1fr;
+    }
+
+    .achievement-card {
+        padding: 28px;
+    }
+
+}
+/* ========================================
+   JOURNEY PAGE GALLERY - IMAGE SIZE
+======================================== */
+
+.journey-gallery .gallery-container {
+    max-width: 900px;
+    margin: 40px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.journey-gallery .gallery-item {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.journey-gallery .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.journey-gallery .gallery-item:hover img {
+    transform: scale(1.04);
+}
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .journey-gallery .gallery-container {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+
+    .journey-gallery .gallery-item {
+        height: 300px;
+    }
+
+}
+/* ========================================
+   FOOTBALL MOMENTS GALLERY
+======================================== */
+
+.journey-gallery {
+    padding: 90px 8%;
+    background: #0d1220;
+    color: white;
+}
+
+.journey-gallery .section-title {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.journey-gallery .section-title p {
+    line-height: 1.7;
+}
+
+.journey-gallery .gallery-container {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.journey-gallery .gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #161d2d;
+}
+
+.journey-gallery .gallery-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+.journey-gallery .gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-caption {
+    padding: 20px;
+}
+
+.gallery-caption h3 {
+    margin: 0 0 8px;
+    font-size: 21px;
+}
+
+.gallery-caption p {
+    margin: 0;
+    line-height: 1.6;
+    opacity: 0.8;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .journey-gallery .gallery-container {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+
+    .journey-gallery .gallery-item img {
+        height: 300px;
+    }
+
+}
+/* ========================================
+   COACHING EXPERIENCE
+======================================== */
+
+.coaching-experience {
+    padding: 90px 8%;
+    background: #f5f5f5;
+}
+
+.coaching-experience-container {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 50px;
+
+    align-items: center;
+}
+
+.coaching-experience-content h2 {
+    font-size: 38px;
+    margin: 10px 0 25px;
+}
+
+.coaching-experience-content p {
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 18px;
+}
+
+.coaching-experience-highlight {
+    padding: 40px 30px;
+    border-radius: 15px;
+
+    background: #111;
+    color: white;
+
+    text-align: center;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.experience-number {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.coaching-experience-highlight h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.coaching-experience-highlight p {
+    margin-bottom: 15px;
+    opacity: 0.85;
+}
+
+.coaching-experience-highlight span {
+    display: inline-block;
+
+    padding: 8px 15px;
+
+    border: 1px solid #dfff00;
+    border-radius: 5px;
+
+    font-weight: bold;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .coaching-experience-container {
+        grid-template-columns: 1fr;
+    }
+
+    .coaching-experience-content h2 {
+        font-size: 30px;
+    }
+
+}
+/* ========================================
+   COACHING GALLERY - IMAGE SIZE
+======================================== */
+
+.coaching-gallery .gallery-container {
+    max-width: 1000px;
+    margin: 40px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.coaching-gallery .gallery-item {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.coaching-gallery .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.3s ease;
+}
+
+.coaching-gallery .gallery-item:hover img {
+    transform: scale(1.04);
+}
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .coaching-gallery .gallery-container {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+
+    .coaching-gallery .gallery-item {
+        height: 300px;
+    }
+
+}
+/* ========================================
+   MY FOOTBALL IDENTITY
+======================================== */
+
+.football-identity {
+    padding: 90px 8%;
+    background: #f5f5f5;
+}
+
+.identity-container {
+    max-width: 1100px;
+    margin: 40px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.identity-card {
+    padding: 35px 25px;
+
+    background: white;
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.3s ease;
+}
+
+.identity-card:hover {
+    transform: translateY(-6px);
+}
+
+.identity-card .service-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.identity-card h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.identity-card p {
+    line-height: 1.7;
+    color: #555;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .identity-container {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+
+}
+/* ========================================
+   MOBILE HAMBURGER MENU
+======================================== */
+
+.menu-toggle {
+    display: none;
+
+    background: none;
+    border: none;
+
+    font-size: 30px;
+    cursor: pointer;
+
+    padding: 5px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .navbar {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+        align-self: flex-end;
+    }
+
+    .nav-links {
+        display: none;
+
+        width: 100%;
+
+        flex-direction: column;
+        align-items: center;
+
+        gap: 15px;
+
+        padding: 15px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        list-style: none;
+    }
+
+    .nav-links a {
+        font-size: 16px;
+    }
+
+}
+/* Mobile menu button */
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+/* Mobile */
+
+@media (max-width: 800px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+}

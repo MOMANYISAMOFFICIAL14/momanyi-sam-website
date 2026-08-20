@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Me | Momanyi Sam</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <h1 class="logo">MOMANYI SAM</h1>
+
+                <!-- Mobile Menu Button -->
+
+<button class="menu-toggle" onclick="toggleMenu()" aria-label="Open navigation">
+    ☰
+</button>
+
+
+<!-- Navigation Links -->
+
+<ul class="nav-links" id="navLinks">
+
+    <li>
+        <a href="index.html">Home</a>
+    </li>
+
+    <li>
+        <a href="about.html">About Me</a>
+    </li>
+
+    <li>
+        <a href="coaching.html">Coaching</a>
+    </li>
+
+    <li>
+        <a href="journey.html">My Journey</a>
+    </li>
+
+    <li>
+        <a href="contact.html">Contact</a>
+    </li>
+
+</ul>
+        </nav>
+    </header>
+
+
+    <!-- Contact Hero -->
+    <section class="contact-page-hero">
+
+        <div class="contact-page-hero-content">
+
+            <p class="welcome">LET'S CONNECT</p>
+
+            <h2>Work With Me</h2>
+
+            <p>
+                Interested in football training, player development
+                or coaching? Let's talk.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="contact-page-section">
+
+        <div class="contact-page-container">
+
+
+            <!-- Contact Information -->
+            <div class="contact-page-info">
+
+                <p class="welcome">GET IN TOUCH</p>
+
+                <h2>Let's Talk Football</h2>
+
+                <p>
+                    Whether you are a player, parent, team or organisation,
+                    I would be happy to discuss how we can work together.
+                </p>
+
+
+                <!-- Email -->
+
+                <div class="contact-detail">
+
+                    <h3>📧 Email</h3>
+
+                    <a href="mailto:smomanyi201@gmail.com">
+                        smomanyi201@gmail.com
+                    </a>
+
+                </div>
+
+
+                <!-- Phone -->
+
+                <div class="contact-detail">
+
+                    <h3>📱 Phone</h3>
+
+                    <a href="tel:+254714098733">
+                        0714098733
+                    </a>
+
+                </div>
+
+
+                <!-- WhatsApp -->
+
+                <div class="contact-detail">
+
+                    <h3>💬 WhatsApp</h3>
+
+                    <a
+                        href="https://wa.me/254714098733"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        Chat with me on WhatsApp
+
+                    </a>
+
+                </div>
+
+
+                <!-- Coaching -->
+
+                <div class="contact-detail">
+
+                    <h3>⚽ Coaching</h3>
+
+                    <p>
+                        Player development, technical training,
+                        tactical awareness and football mentorship.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Contact Form -->
+
+            <div class="contact-page-form">
+
+                <h2>Send Me a Message</h2>
+
+                <form id="contactForm">
+
+                    <label for="name">
+                        Your Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required>
+
+
+                    <label for="email">
+                        Your Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+
+
+                    <label for="subject">
+                        Subject
+                    </label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="What would you like to discuss?">
+
+
+                    <label for="message">
+                        Your Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="7"
+                        placeholder="Write your message here..."
+                        required></textarea>
+
+
+                    <button
+                        type="submit"
+                        class="btn">
+
+                        test send
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Call To Action -->
+
+    <section class="contact-cta">
+
+        <p class="welcome">
+            FOOTBALL • DEVELOPMENT • PURPOSE
+        </p>
+
+        <h2>
+            Let's Build Something Great
+        </h2>
+
+        <p>
+            Every great football journey begins with a conversation.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 Momanyi Sam. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- Contact Form JavaScript -->
+
+    <script>
+                   const contactForm =
+            document.getElementById("contactForm");
+
+        
+        contactForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+           
+            const name =
+                document.getElementById("name").value;
+
+            const email =
+                document.getElementById("email").value;
+
+            const subject =
+                document.getElementById("subject").value;
+
+            const message =
+                document.getElementById("message").value;
+
+
+            const emailSubject =
+                subject || "Website Contact Message";
+
+
+            const emailBody =
+                "Name: " + name + "\n\n" +
+                "Email: " + email + "\n\n" +
+                "Message:\n" + message;
+
+
+            const mailtoLink =
+                "mailto:smomanyi201@gmail.com" +
+                "?subject=" +
+                encodeURIComponent(emailSubject) +
+                "&body=" +
+                encodeURIComponent(emailBody);
+
+
+            window.location.href = mailtoLink;
+
+        });
+
+    </script>
+<script>
+
+function toggleMenu() {
+
+    const navLinks = document.getElementById("navLinks");
+
+    navLinks.classList.toggle("active");
+
+}
+</script>
+</body>
+
+</html>
